@@ -14,7 +14,7 @@
     Software testing ensures a program meets requirements and remains error-free. In Python, the assert statement serves as a foundational testing tool by verifying specific conditions and triggering errors when they are not met. Complementing this, debugging identifies and resolves logic, input, or syntax errors within the code. Developers commonly debug by using print() statements to trace program flow or by leveraging advanced debugging tools in editors like VS Code and Thonny. Together, systematic testing and debugging enhance code quality, ensuring software reliability and stability.
 </div>
 
-#### Assignment
+### Assignment
 <div align="justify">
     Make a simple program with test unit (```assert``` syntax) and also try debugger feature.
 </div>
@@ -58,7 +58,7 @@ Testing-Debug/
     ```
 - Third, enjoy~!
 
-nb: please change your current directory to src/ for easier running. 
+nb: please change your current directory to src/ for easier running.<br>
 please don't bother to check your own Python version : ```python3/py --version``` since this was using most newer version.
 
 ---
