@@ -1,3 +1,7 @@
 # Environtment
 **/.venv
 **/.env
+
+# Cache
+**/__pycache__
+**/.pyc
